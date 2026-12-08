@@ -1665,3 +1665,58 @@ Ignoring today's unfinished bar (2026-12-07); deciding on the last completed ses
 Ignoring today's unfinished bar (2026-12-07); deciding on the last completed session.
 Ignoring today's unfinished bar (2026-12-07); deciding on the last completed session.
 Rebuilt dashboard.html
+
+===== 2026-12-08 11:30:04 EST =====
+Started 2h 00m after the open - the scheduler was late. The signal is unaffected, but any fill is at the price now, not at the open.
+
+--------------------------------------------------------
+AAPL  (1 of 3)
+
+Fetching 100 trading days of AAPL data...
+Ignoring today's unfinished bar (2026-12-08); deciding on the last completed session.
+
+Symbol            AAPL
+Latest bar        2026-12-07
+Close             $349.46
+20-day average     $351.48
+50-day average     $344.69
+Gap               $+6.60 on 2026-12-04 -> $+6.79 today
+
+Signal            none - the averages did not cross. The fast line stayed above the slow one.
+Nothing to do.
+
+--------------------------------------------------------
+JPM  (2 of 3)
+
+Fetching 100 trading days of JPM data...
+Ignoring today's unfinished bar (2026-12-08); deciding on the last completed session.
+
+Symbol            JPM
+Latest bar        2026-12-07
+Close             $314.78
+20-day average     $326.90
+50-day average     $331.89
+Gap               $-4.53 on 2026-12-04 -> $-4.98 today
+
+Signal            none - the averages did not cross. The fast line stayed below the slow one.
+Nothing to do.
+
+--------------------------------------------------------
+XOM  (3 of 3)
+
+Fetching 100 trading days of XOM data...
+Ignoring today's unfinished bar (2026-12-08); deciding on the last completed session.
+
+Symbol            XOM
+Latest bar        2026-12-07
+Close             $162.15
+20-day average     $162.52
+50-day average     $168.19
+Gap               $-5.48 on 2026-12-04 -> $-5.67 today
+
+Signal            none - the averages did not cross. The fast line stayed below the slow one.
+Nothing to do.
+Ignoring today's unfinished bar (2026-12-08); deciding on the last completed session.
+Ignoring today's unfinished bar (2026-12-08); deciding on the last completed session.
+Ignoring today's unfinished bar (2026-12-08); deciding on the last completed session.
+Rebuilt dashboard.html
