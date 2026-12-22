@@ -1995,3 +1995,52 @@ Ignoring today's unfinished bar (2026-12-18); deciding on the last completed ses
 Ignoring today's unfinished bar (2026-12-18); deciding on the last completed session.
 Ignoring today's unfinished bar (2026-12-18); deciding on the last completed session.
 Rebuilt dashboard.html
+
+===== 2026-12-22 09:07:11 EST =====
+Started 23 min before the open. Any order will queue for it.
+
+--------------------------------------------------------
+AAPL  (1 of 3)
+
+Fetching 100 trading days of AAPL data...
+
+Symbol            AAPL
+Latest bar        2026-12-21
+Close             $342.01
+20-day average     $344.87
+50-day average     $345.48
+Gap               $-0.47 on 2026-12-18 -> $-0.61 today
+
+Signal            none - the averages did not cross. The fast line stayed below the slow one.
+Nothing to do.
+
+--------------------------------------------------------
+JPM  (2 of 3)
+
+Fetching 100 trading days of JPM data...
+
+Symbol            JPM
+Latest bar        2026-12-21
+Close             $305.93
+20-day average     $310.82
+50-day average     $325.93
+Gap               $-15.42 on 2026-12-18 -> $-15.11 today
+
+Signal            none - the averages did not cross. The fast line stayed below the slow one.
+Nothing to do.
+
+--------------------------------------------------------
+XOM  (3 of 3)
+
+Fetching 100 trading days of XOM data...
+
+Symbol            XOM
+Latest bar        2026-12-21
+Close             $155.90
+20-day average     $157.53
+50-day average     $166.40
+Gap               $-8.91 on 2026-12-18 -> $-8.87 today
+
+Signal            none - the averages did not cross. The fast line stayed below the slow one.
+Nothing to do.
+Rebuilt dashboard.html
